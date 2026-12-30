@@ -1,0 +1,26 @@
+id,nome,email,cargo,departamento,salario,data_contratacao,status
+101,Ana Carolina Souza,ana.souza@empresa.com.br,Engenheira de Dados,Engenharia,12500.00,2022-03-14,ATIVO
+102,  Bruno Henrique Lima  ,bruno.lima@empresa.com.br,Analista de BI,Dados,7800.50,2021-11-02,ATIVO
+103,"Mendes, Carla",carla.mendes@empresa.com.br,"Gerente de Projetos, TI",Operações,15000.00,2020-01-20,ATIVO
+104,Diego Alves,DIEGO.ALVES@EMPRESA.COM.BR,Desenvolvedor Back-end,Engenharia,9200.00,2023-06-01,ativo
+105,Eduarda Rocha,,Designer UX,Produto,6900.00,2022-08-19,ATIVO
+106,Fernando Castro,fernando.castro_empresa.com.br,Analista Financeiro,Financeiro,6100.00,2021-05-10,ATIVO
+107,Gabriela Martins,gabriela.martins@empresa.com.br,Analista de RH,Pessoas,"R$ 5.400,00",2023-02-13,ATIVO
+108,Henrique Oliveira,henrique.oliveira@empresa.com.br,Suporte Técnico,TI,4200,50,15/07/2022,ATIVO
+109,Isabela Nunes,isabela.nunes@empresa.com.br,   ,Marketing,5800.00,2022-09-30,INATIVO
+110,João Pedro Ferreira,joao.ferreira@empresa.com.br,Cientista de Dados,Dados,a combinar,2024-02-30,ATIVO
+111,Karina Duarte,karina.duarte@empresa.com.br,Coordenadora de Vendas,Comercial,-3200.00,2021-04-05,ATIVO
+101,Ana Carolina Souza,ana.souza@empresa.com.br,Engenheira de Dados,Engenharia,12500.00,2022-03-14,ATIVO
+
+112,Lucas Moreira,lucas moreira@empresa.com.br,Estagiário,Engenharia,1800.00,2030-01-15,ATIVO
+113,Mariana Gomes,mariana@empresa,Tech Lead,Engenharia,16200.00,2019-10-08,ATIVO
+114,N/A,nathan.ribeiro@empresa.com.br,DevOps,Infraestrutura,null,2022-12-01,ATIVO
+102,Bruno H. Lima,bruno.outro@empresa.com.br,Analista de BI Sênior,Dados,9500.00,2021-11-02,ATIVO
+115,Otávio Mendes,diego.alves@empresa.com.br,QA,Engenharia,6500.00,2023-09-18,AFASTADO
+116,Patricia Silva,patricia.silva@empresa.com.br,Analista Fiscal
+117,Rafael Teixeira,rafael.teixeira@empresa.com.br,Contador,Financeiro,7300.00,2020-06-22,ATIVO,OBSERVACAO_EXTRA
+abc,Sofia Almeida,sofia.almeida@empresa.com.br,Product Manager,Produto,14000.00,ontem,DESLIGADO
+118,Thiago Barbosa,thiago@@empresa.com.br,-,Operações,0,2023-04-11,ATIVO
+119,Ursula Campos,ursula.campos@empresa.com.br,Analista de Segurança,Infraestrutura,"11300.75",2022-07-04,ATIVO
+,Vinícius Costa,vinicius.costa@empresa.com.br,Desenvolvedor Front-end,Engenharia,8100.00,2023-03-27,ATIVO
+120,Yasmin Freitas,yasmin.freitas@empresa.com.br,Analista de Dados,Dados,8450.25,2024-01-08,INATIVO
